@@ -1,0 +1,7 @@
+aiogram==2.25.1
+pytz
+python-dotenv
+sqlalchemy
+asyncpg
+psycopg2-binary
+aiohttp
